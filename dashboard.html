@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | E-Arsip SPPD</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-bg">
+  <header class="app-header">
+    <div class="brand">
+      <img src="logo-bawaslu.png" class="logo-sm" alt="Bawaslu">
+      <div>
+        <div class="title">E-Arsip SPPD Bawaslu Bolsel</div>
+        <div class="subtitle">Sistem Arsip Dokumen SPPD</div>
+      </div>
+    </div>
+    <div class="head-actions">
+      <a class="link" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1LXqoK6Ck0QNhcDza_x2vtQKTZsk1w8Pz3TnB6FbOP4I/edit">Spreadsheet</a>
+      <a class="link" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/1JZHdaI2NQl7S7Cmmxl22IXvgwzTUSd9v">Folder Drive</a>
+      <button id="btnLogout" class="btn ghost">Keluar</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Input Data SPPD</h2>
+      <form id="sppdForm" class="grid">
+        <div class="field"><input name="tahapKegiatan" placeholder="Tahap Kegiatan" required></div>
+        <div class="field"><input name="sumberDana" placeholder="Sumber Dana" required></div>
+        <div class="field"><input name="tahunAnggaran" type="number" placeholder="Tahun Anggaran" required></div>
+        <div class="field"><input name="noSurat" placeholder="No Surat Tugas" required></div>
+        <div class="field"><input name="tglBerangkat" type="date" placeholder="Tanggal Berangkat" required></div>
+        <div class="field"><input name="tglKembali" type="date" placeholder="Tanggal Kembali" required></div>
+        <div class="field"><input name="asal" placeholder="Daerah Asal" required></div>
+        <div class="field"><input name="tujuan" placeholder="Daerah Tujuan" required></div>
+        <div class="field"><input name="jumlah" type="number" placeholder="Jumlah SPPD" required></div>
+        <div class="field span-2"><textarea name="keterangan" placeholder="Keterangan (opsional)" rows="2"></textarea></div>
+        <div class="field span-2">
+          <label class="muted">Upload Bukti (PDF/JPG/PNG)</label>
+          <input type="file" id="buktiFile" name="buktiFile" accept="application/pdf,image/*">
+        </div>
+        <div class="span-2">
+          <button type="submit" class="btn primary wide">💾 Simpan Data</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="table-head">
+        <h2>Data Arsip SPPD</h2>
+        <input id="searchInput" class="search" placeholder="Cari berdasarkan tahap, sumber, tahun, tujuan...">
+      </div>
+      <div class="table-wrap">
+        <table id="dataTable" class="table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Tahap</th>
+              <th>Sumber</th>
+              <th>Tahun</th>
+              <th>No Surat</th>
+              <th>Tgl Berangkat</th>
+              <th>Tgl Kembali</th>
+              <th>Asal</th>
+              <th>Tujuan</th>
+              <th>Jumlah</th>
+              <th>Keterangan</th>
+              <th>Bukti</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast-container"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+body{font-family:'Poppins',sans-serif;background:#0b1220;color:#e5e7eb;margin:0;padding:0}
+.login-wrap,.app-bg{display:flex;align-items:center;justify-content:center;min-height:100vh}
+.login-card{background:#0f172a;padding:32px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.5);text-align:center;width:300px}
+.logo{width:80px;margin-bottom:10px}
+.btn{padding:10px 16px;border:none;border-radius:8px;cursor:pointer}
+.btn.primary{background:linear-gradient(180deg,#ff8a2b,#ffab2e);font-weight:bold}
+.btn.ghost{border:1px solid #fff;background:transparent;color:#fff}
+.container{width:90%;max-width:1000px;margin:20px auto}
+.card{background:#0f172a;padding:16px;border-radius:12px;margin-bottom:16px}
+.table{width:100%;border-collapse:collapse}
+.table th{background:#ff8a2b;color:#000;padding:8px}
+.table td{padding:8px;border-top:1px solid #1e293b}
